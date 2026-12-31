@@ -1,16 +1,17 @@
-<div align="center">
-
-<img src="./assets/reze-chainsaw-man.gif" alt="Reze from Chainsaw Man" width="220">
+<img src="./assets/reze-chainsaw-man.gif" alt="Reze from Chainsaw Man" width="230" align="right">
 
 # hey, you. i’m Prince 👋
 
-**student dev from Mau, India. i build Android, Linux and AI stuff.**
+**student dev from Mau, India.**  
+i build Android, Linux and AI stuff.
 
-*it works on my machine. that’s the warranty.*
+> it works on my machine. that’s the warranty.
 
-[portfolio](https://princesahani.site) · [guestbook (free hamburger*)](https://princesahani.site/guestbook) · [email](mailto:princesahanigamer99@gmail.com)
+🌐 [portfolio](https://princesahani.site)  
+🍔 [guestbook (free hamburger*)](https://princesahani.site/guestbook)  
+📮 [email](mailto:princesahanigamer99@gmail.com)
 
-</div>
+<br clear="right">
 
 ## stuff i made instead of sleeping
 
