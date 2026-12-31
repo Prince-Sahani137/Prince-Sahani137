@@ -41,4 +41,7 @@
 open to open-source collabs, especially dev tools, Android and local AI.
 found a bug? open an issue. found it funny? drop a ⭐, i’m fragile.
 
+<img src="./assets/banner.gif" alt="elllooooooo :3, student dev" width="100%">
+
 <sub>*the hamburger is imaginary. i ate it. the cookies too.</sub>
+
