@@ -1,6 +1,6 @@
 <img src="./assets/reze-chainsaw-man.gif" alt="Reze from Chainsaw Man" width="230" align="right">
 
-<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=30&color=E5534B&width=480&height=60&lines=elllooooooo+%3A3;i+ate+all+the+cookies;it+works+on+my+machine" alt="elllooooooo :3">
+<img src="https://readme-typing-svg.demolab.com?font=Permanent+Marker&size=30&color=E5534B&width=480&height=60&lines=elllooooooo+%3A3&repeat=false" alt="elllooooooo :3">
 
 ### ✦ *student dev* from **Mau, India** ✦
 ⌁ i build **`Android`** · **`Linux`** · **`AI`** stuff ⌁
