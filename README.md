@@ -9,6 +9,10 @@ Kotlin · Rust · TypeScript · Python · C++
 
 </div>
 
+<p align="center">
+  <img src="./assets/showcase.gif" alt="Veyra music player, TailDeck Linux control panel and princesahani.site portfolio showcase" width="860">
+</p>
+
 ---
 
 ## About
