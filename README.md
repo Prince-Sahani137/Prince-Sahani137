@@ -30,35 +30,6 @@ I'm a student developer from Mau, India. I like building tools that run locally,
 | [M5StickChat](https://github.com/Prince-Sahani137/M5StickChat) | Pocket AI chatbot for the M5StickC Plus2 using local or cloud Ollama models | C++, PlatformIO, ESP32 |
 | [Volt](https://github.com/Prince-Sahani137/volt-learning) | Interactive CBSE Class 12 Physics learning PWA with simulations and practice | TypeScript, React, Vite, Cloudflare |
 
-## Packages & installs
-
-### npm
-
-[`veyra-music`](https://www.npmjs.com/package/veyra-music) — CLI installer and launcher for the Veyra desktop music player.
-
-```bash
-npm install --global veyra-music
-veyra-music install
-```
-
-GitHub Packages mirror: [`@prince-sahani137/veyra-music`](https://github.com/Prince-Sahani137/Veyra/pkgs/npm/veyra-music) (also shown in the **Packages** tab of this profile).
-
-### APT (Debian / Ubuntu, amd64)
-
-Veyra ships a signed APT repository hosted on GitHub Pages. GitHub Packages does not host APT repositories, so the repository lives at [prince-sahani137.github.io/Veyra](https://prince-sahani137.github.io/Veyra/).
-
-```bash
-sudo install -d -m 0755 /etc/apt/keyrings
-
-curl -fsSL https://prince-sahani137.github.io/Veyra/veyra-archive-keyring.gpg \
-  | sudo tee /etc/apt/keyrings/veyra-archive-keyring.gpg >/dev/null
-sudo chmod 0644 /etc/apt/keyrings/veyra-archive-keyring.gpg
-
-echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/veyra-archive-keyring.gpg] https://prince-sahani137.github.io/Veyra stable main" \
-  | sudo tee /etc/apt/sources.list.d/veyra.list >/dev/null
-
-sudo apt update && sudo apt install veyra
-```
 
 ### Releases
 
