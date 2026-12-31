@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" alt="elllooooooo :3, student dev" width="100%">
+<img src="./assets/banner.gif" alt="elllooooooo :3, student dev" width="100%">
 
 <img src="./assets/reze-chainsaw-man.gif" alt="Reze from Chainsaw Man" width="230" align="right">
 
