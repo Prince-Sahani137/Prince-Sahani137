@@ -5,7 +5,7 @@
 **Student developer building open-source Android, Linux & AI tools.**  
 Kotlin · Rust · TypeScript · Python · C++
 
-[Website](https://princesahani.site) · [Email](mailto:princesahanigamer99@gmail.com) · [npm](https://www.npmjs.com/package/veyra-music) · [APT repository](https://prince-sahani137.github.io/Veyra/)
+[Website](https://princesahani.site) · [Email](mailto:princesahanigamer99@gmail.com) · [Packages](https://github.com/Prince-Sahani137?tab=packages) · [npm](https://www.npmjs.com/package/veyra-music) · [APT repository](https://prince-sahani137.github.io/Veyra/)
 
 </div>
 
