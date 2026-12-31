@@ -1,4 +1,6 @@
-<div align="center">
+<table>
+<tr>
+<td valign="top" width="64%">
 
 # Prince Sahani
 
@@ -7,14 +9,6 @@ Kotlin · Rust · TypeScript · Python · C++
 
 [Website](https://princesahani.site) · [Email](mailto:princesahanigamer99@gmail.com) · [Packages](https://github.com/Prince-Sahani137?tab=packages) · [npm](https://www.npmjs.com/package/veyra-music) · [APT repository](https://prince-sahani137.github.io/Veyra/)
 
-</div>
-
-<p align="center">
-  <img src="./assets/reze-chainsaw-man.gif" alt="Reze from Chainsaw Man" width="300">
-</p>
-
----
-
 ## About
 
 I'm a student developer from Mau, India. I like building tools that run locally, respect privacy, and work well on real hardware — from Android phones and microcontrollers to Linux desktops and self-hosted servers.
@@ -22,6 +16,17 @@ I'm a student developer from Mau, India. I like building tools that run locally,
 - Currently building **PalmForge** (Android AI workspace) and **Kelmis** (native Linux developer workspace).
 - Maintaining **Veyra**, **TailDeck**, **M5StickChat** and **Volt**.
 - Open to open-source collaboration on developer tooling, Android, Linux and local AI.
+
+</td>
+<td valign="top" width="36%" align="center">
+
+<img src="./assets/reze-chainsaw-man.gif" alt="Reze from Chainsaw Man" width="280">
+
+</td>
+</tr>
+</table>
+
+---
 
 ## Featured projects
 
